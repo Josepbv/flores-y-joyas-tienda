@@ -22,7 +22,7 @@ El proyecto se planificó antes de escribir código: modelo de datos, rutas, ár
 
 - [x] **Fase 0 · Esqueleto:** proyecto Vite, React Router y estructura de carpetas
 - [x] **Fase 1 · Datos:** tipos, catálogo de productos en JSON y servicio de productos
-- [ ] **Fase 2 · Navegación:** layout, cabecera, pie y rutas
+- [x] **Fase 2 · Navegación:** layout, cabecera, pie y rutas
 - [ ] **Fase 3 · Catálogo:** tarjetas de producto, filtro por categoría y buscador
 - [ ] **Fase 4 · Ficha de producto:** galería, selector de cantidad y añadir al carrito
 - [ ] **Fase 5 · Carrito:** reducer, contexto, persistencia y contador en la cabecera
