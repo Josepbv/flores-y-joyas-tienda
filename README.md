@@ -1,32 +1,45 @@
-# React + TypeScript + Vite
+# Flores y Joyas · Tienda online
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Tienda online de **Flores y Joyas**, un negocio de bisutería artesanal hecha con flores naturales. Es una aplicación de una sola página (SPA) con React y TypeScript: catálogo con filtros, ficha de producto, carrito persistente y proceso de compra simulado.
 
-Currently, two official plugins are available:
+> **Estado:** en desarrollo. La hoja de ruta de abajo muestra qué está hecho y qué falta.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tecnologías
 
-## React Compiler
+- React + TypeScript
+- Vite
+- React Router
+- CSS Modules
+- Context API + `useReducer` para el carrito, guardado en `localStorage`
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Arquitectura
 
-## Expanding the Oxlint configuration
+El proyecto se planificó antes de escribir código: modelo de datos, rutas, árbol de componentes, flujo de datos y estructura de carpetas.
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+[docs/ARQUITECTURA.md](docs/ARQUITECTURA.md)
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+## Hoja de ruta
+
+- [x] **Fase 0 · Esqueleto:** proyecto Vite, React Router y estructura de carpetas
+- [ ] **Fase 1 · Datos:** tipos, catálogo de productos en JSON y servicio de productos
+- [ ] **Fase 2 · Navegación:** layout, cabecera, pie y rutas
+- [ ] **Fase 3 · Catálogo:** tarjetas de producto, filtro por categoría y buscador
+- [ ] **Fase 4 · Ficha de producto:** galería, selector de cantidad y añadir al carrito
+- [ ] **Fase 5 · Carrito:** reducer, contexto, persistencia y contador en la cabecera
+- [ ] **Fase 6 · Checkout:** formulario validado y confirmación del pedido
+- [ ] **Fase 7 · Acabado:** responsive, accesibilidad y despliegue
+
+## Ejecutar en local
+
+Requiere Node.js 24 o superior.
+
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+La aplicación se abre en `http://localhost:5173`.
+
+## Autor
+
+Josep Barrué Vicent · [LinkedIn](https://www.linkedin.com/in/josep-barrue-vicent)
