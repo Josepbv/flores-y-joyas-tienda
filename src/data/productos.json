@@ -1,0 +1,146 @@
+[
+  {
+    "id": "pendientes-margarita",
+    "nombre": "Pendientes Margarita",
+    "descripcion": "Margaritas naturales prensadas y selladas en resina, con ganchos de acero inoxidable. 3 cm de largo.",
+    "precio": 1800,
+    "categoria": "pendientes",
+    "imagenes": [
+      "/img/productos/pendientes-margarita-1.svg",
+      "/img/productos/pendientes-margarita-2.svg"
+    ],
+    "stock": 6
+  },
+  {
+    "id": "pendientes-lavanda",
+    "nombre": "Pendientes Lavanda",
+    "descripcion": "Ramitas de lavanda seca en una gota de resina transparente. Ganchos de plata de ley 925. 4 cm de largo.",
+    "precio": 2000,
+    "categoria": "pendientes",
+    "imagenes": [
+      "/img/productos/pendientes-lavanda-1.svg",
+      "/img/productos/pendientes-lavanda-2.svg"
+    ],
+    "stock": 4
+  },
+  {
+    "id": "pendientes-hortensia",
+    "nombre": "Pendientes Hortensia",
+    "descripcion": "Botones con flores de hortensia azul en resina y cierre de presión de acero inoxidable. 1,2 cm de diámetro.",
+    "precio": 1600,
+    "categoria": "pendientes",
+    "imagenes": [
+      "/img/productos/pendientes-hortensia-1.svg",
+      "/img/productos/pendientes-hortensia-2.svg"
+    ],
+    "stock": 0
+  },
+  {
+    "id": "collar-margarita",
+    "nombre": "Collar Margarita",
+    "descripcion": "Colgante redondo con margaritas naturales en resina sobre cadena de acero inoxidable dorado de 45 cm.",
+    "precio": 2400,
+    "categoria": "collares",
+    "imagenes": [
+      "/img/productos/collar-margarita-1.svg",
+      "/img/productos/collar-margarita-2.svg"
+    ],
+    "stock": 3
+  },
+  {
+    "id": "collar-rosa-silvestre",
+    "nombre": "Collar Rosa Silvestre",
+    "descripcion": "Colgante en forma de gota con pétalos de rosa silvestre y pan de oro. Cadena ajustable de 40 a 45 cm.",
+    "precio": 2800,
+    "categoria": "collares",
+    "imagenes": [
+      "/img/productos/collar-rosa-silvestre-1.svg",
+      "/img/productos/collar-rosa-silvestre-2.svg"
+    ],
+    "stock": 5
+  },
+  {
+    "id": "collar-helecho",
+    "nombre": "Collar Helecho",
+    "descripcion": "Hoja de helecho prensada en un colgante rectangular de resina. Cadena de acero inoxidable de 50 cm.",
+    "precio": 2600,
+    "categoria": "collares",
+    "imagenes": [
+      "/img/productos/collar-helecho-1.svg",
+      "/img/productos/collar-helecho-2.svg"
+    ],
+    "stock": 2
+  },
+  {
+    "id": "pulsera-nomeolvides",
+    "nombre": "Pulsera Nomeolvides",
+    "descripcion": "Pulsera rígida con pequeñas flores de nomeolvides en resina. Abierta y ajustable a la muñeca.",
+    "precio": 2200,
+    "categoria": "pulseras",
+    "imagenes": [
+      "/img/productos/pulsera-nomeolvides-1.svg",
+      "/img/productos/pulsera-nomeolvides-2.svg"
+    ],
+    "stock": 4
+  },
+  {
+    "id": "pulsera-flores-silvestres",
+    "nombre": "Pulsera Flores Silvestres",
+    "descripcion": "Cadena fina con tres charms de flores silvestres en resina. Cierre de mosquetón, 17 cm más 3 cm de extensión.",
+    "precio": 2500,
+    "categoria": "pulseras",
+    "imagenes": [
+      "/img/productos/pulsera-flores-silvestres-1.svg",
+      "/img/productos/pulsera-flores-silvestres-2.svg"
+    ],
+    "stock": 7
+  },
+  {
+    "id": "pulsera-lavanda",
+    "nombre": "Pulsera Lavanda",
+    "descripcion": "Cordón de algodón encerado con un charm de lavanda en resina. Nudo corredizo ajustable.",
+    "precio": 1900,
+    "categoria": "pulseras",
+    "imagenes": [
+      "/img/productos/pulsera-lavanda-1.svg",
+      "/img/productos/pulsera-lavanda-2.svg"
+    ],
+    "stock": 10
+  },
+  {
+    "id": "anillo-margarita",
+    "nombre": "Anillo Margarita",
+    "descripcion": "Anillo de acero inoxidable con una margarita natural en resina. Ajustable.",
+    "precio": 1700,
+    "categoria": "anillos",
+    "imagenes": [
+      "/img/productos/anillo-margarita-1.svg",
+      "/img/productos/anillo-margarita-2.svg"
+    ],
+    "stock": 8
+  },
+  {
+    "id": "anillo-rosa",
+    "nombre": "Anillo Rosa",
+    "descripcion": "Cabujón de resina con pétalos de rosa y pan de oro sobre base de plata de ley 925. Ajustable.",
+    "precio": 2100,
+    "categoria": "anillos",
+    "imagenes": [
+      "/img/productos/anillo-rosa-1.svg",
+      "/img/productos/anillo-rosa-2.svg"
+    ],
+    "stock": 3
+  },
+  {
+    "id": "anillo-paniculata",
+    "nombre": "Anillo Paniculata",
+    "descripcion": "Pequeñas flores secas de paniculata en un cabujón de resina. Base de acero inoxidable ajustable.",
+    "precio": 1500,
+    "categoria": "anillos",
+    "imagenes": [
+      "/img/productos/anillo-paniculata-1.svg",
+      "/img/productos/anillo-paniculata-2.svg"
+    ],
+    "stock": 6
+  }
+]
